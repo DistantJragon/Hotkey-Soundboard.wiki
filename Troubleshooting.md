@@ -1,0 +1,1 @@
+Windows versions released before Windows 8.1 may be missing a possibly required DLL called `d3dcompiler_47.dll`. This DLL was omitted from distribution due to licensing concerns. You can download the DLL from the DirectX SDK / Windows SDK, depending on the installed Windows version.
